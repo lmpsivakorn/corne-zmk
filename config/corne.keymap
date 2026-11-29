@@ -117,8 +117,8 @@
       label = "EXT";
       bindings = <
 &trans          &kp N1    &kp N2    &kp N3          &kp N4     &kp N5     &kp N6  &kp N7   &kp N8            &kp N9             &kp N0     &trans
-&trans          &kp HOME  &kp LEFT  &kp UP_ARROW    &kp RIGHT  &kp END    &trans  &kp SQT  &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &trans     &kp BACKSLASH
-&kp LEFT_SHIFT  &trans    &trans    &kp DOWN_ARROW  &trans     &trans     &trans  &trans   &trans            &kp MINUS          &kp EQUAL  &trans
+&trans          &kp HOME  &trans    &kp UP_ARROW    &trans     &kp END    &trans  &kp SQT  &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &trans     &kp BACKSLASH
+&kp LEFT_SHIFT  &trans    &kp LEFT  &kp DOWN_ARROW  &kp RIGHT  &trans     &trans  &kp DOT  &trans            &kp MINUS          &kp EQUAL  &trans
                                     &trans          &trans     &trans     &trans  &trans   &trans
       >;
     };
