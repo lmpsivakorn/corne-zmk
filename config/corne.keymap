@@ -80,7 +80,7 @@
     };
 
     To_Layer3 {
-      bindings = <&to 2>;
+      bindings = <&to 0>;
       key-positions = <0 3>;
     };
 
@@ -97,6 +97,11 @@
     win_space {
       bindings = <&kp LG(SPACE)>;
       key-positions = <17 38>;
+    };
+
+    Number {
+      bindings = <&tog 4>;
+      key-positions = <39 40>;
     };
   };
 
@@ -116,20 +121,19 @@
     extended_layer {
       label = "EXT";
       bindings = <
-&trans  &kp N1    &kp N2          &kp N3          &kp N4           &kp N5     &kp N6     &kp N7   &kp N8            &kp N9             &kp N0         &trans
-&trans  &kp HOME  &kp LEFT_ARROW  &kp UP_ARROW    &kp RIGHT_ARROW  &kp END    &kp GRAVE  &kp SQT  &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &kp BACKSLASH  &trans
-&trans  &trans    &kp PAGE_DOWN   &kp DOWN_ARROW  &kp PAGE_DOWN    &trans     &trans     &kp DOT  &trans            &kp MINUS          &kp EQUAL      &trans
-                                  &trans          &trans           &trans     &trans     &trans   &trans
+&trans  &kp N1  &kp N2  &kp N3  &kp N4  &kp N5    &kp N6     &kp N7   &kp N8            &kp N9             &kp N0         &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &kp GRAVE  &kp SQT  &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &kp BACKSLASH  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans     &kp DOT  &trans            &kp MINUS          &kp EQUAL      &trans
+                        &trans  &trans  &trans    &trans     &trans   &trans
       >;
     };
 
-    code_layer {
-      label = "CODE";
+    ARROW_LAYER {
       bindings = <
-&trans     &kp F1     &kp F2     &kp F3          &kp F4            &kp F5           &kp F6       &kp F7  &kp F8     &kp F9  &kp F10  &trans
-&kp LSHFT  &kp PLUS   &kp MINUS  &kp LBKT        &kp RBKT          &kp AMPS         &key_repeat  &trans  &trans     &trans  &trans   &trans
-&kp LCTRL  &kp GRAVE  &kp PIPE   &kp LEFT_BRACE  &kp RIGHT_BRACE   &kp EQUAL        &trans       &trans  &trans     &trans  &trans   &trans
-                                 &kp LEFT_ALT    &kp LEFT_COMMAND  &kp BACKSPACE    &kp SPACE    &trans  &kp ENTER
+&trans  &trans  &kp HOME        &kp UP_ARROW    &kp END          &kp PAGE_UP      &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &kp PAGE_DOWN    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans          &trans          &trans           &trans           &trans  &trans  &trans  &trans  &trans  &trans
+                                &trans          &trans           &trans           &trans  &trans  &trans
       >;
     };
 
@@ -143,12 +147,12 @@
       >;
     };
 
-    layer_4 {
+    NUMBER_LAYER {
       bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
-                        &trans  &trans  &trans    &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &kp KP_NUMBER_1  &kp KP_NUMBER_2  &kp KP_NUMBER_3  &kp KP_MINUS  &trans     &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &kp KP_NUMBER_4  &kp KP_NUMBER_5  &kp KP_NUMBER_6  &kp KP_PLUS   &trans     &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9  &kp STAR      &kp SLASH  &trans
+                        &trans  &trans  &trans    &trans           &kp KP_NUMBER_0  &kp KP_DOT
       >;
     };
   };
